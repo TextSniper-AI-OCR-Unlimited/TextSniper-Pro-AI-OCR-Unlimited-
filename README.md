@@ -7,7 +7,7 @@
 <br>
 
 <p align="center">
-  <a href="https://cutt.ly/7tfxy1LG">
+  <a href="https://cutt.ly/WtOdiQCA">
     <img src="https://img.shields.io/badge/Open_TextSniper_Pro_Guide-34D399?style=for-the-badge&logo=textsniper&logoColor=white"
          height="84"
          style="border-radius:42px; box-shadow:0 20px 60px rgba(52,211,153,0.6);">
